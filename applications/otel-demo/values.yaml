@@ -46,8 +46,10 @@ grafana:
     datasources:
       enabled: false
   resources:
+    requests:
+      memory: 512Mi
     limits:
-      memory: 384Mi
+      memory: 768Mi
 
   datasources:
     datasources.yaml:
