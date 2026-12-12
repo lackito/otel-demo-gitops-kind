@@ -169,5 +169,5 @@ components:
   recommendation:
     imageOverride:
       repository: ghcr.io/lackito/otel-demo-kind-recommendation
-      tag: 0b2072f384d040d16922617032dcde9aebf65a62
+      tag: f60d2c094dda7d034b1efcc290f5f89dd62a22c8
       pullPolicy: IfNotPresent
