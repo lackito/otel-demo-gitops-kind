@@ -164,7 +164,7 @@ components:
   product-catalog:
     imageOverride:
       repository: ghcr.io/lackito/otel-demo-kind-product-catalog
-      tag: cb7e5a4695e38a82bc97e4f12584fbdeec9a30b2
+      tag: f60d2c094dda7d034b1efcc290f5f89dd62a22c8
       pullPolicy: IfNotPresent
   recommendation:
     imageOverride:
