@@ -157,10 +157,17 @@ components:
             </body>
             </html>
   ad:
+    resources:
+      limits:
+        memory: 512Mi
     imageOverride:
       repository: ghcr.io/lackito/otel-demo-kind-ad
       tag: bcd21757b3c14442869c3daa6e22b6cd12d4f0b6
       pullPolicy: IfNotPresent
+  fraud-detection:
+    resources:
+      limits:
+        memory: 512Mi
   product-catalog:
     imageOverride:
       repository: ghcr.io/lackito/otel-demo-kind-product-catalog
